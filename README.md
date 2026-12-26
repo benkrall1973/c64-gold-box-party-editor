@@ -1,12 +1,14 @@
-# C64 Gold Box Party Editor
+# C64 EasyFlash Gold Box Party & Reserve Editor
 
-**Give your party a second shot at that dungeon.** Heal a battered fighter, restock your archer’s quiver, or see what a Long Sword +5 can do in *Curse of the Azure Bonds*. Edit the whole party in one sitting, then pick up the adventure where you left off.
+**Give your party a second shot at that dungeon.** Heal a battered fighter, restock your archer’s quiver, or see what a Long Sword +5 can do in *Curse of the Azure Bonds*. Edit characters while they’re still in your party, or open separately saved characters on the same D64.
 
 [**Download the editor (ZIP)**](https://github.com/benkrall1973/c64-gold-box-party-editor/archive/refs/heads/main.zip) · [Supported games](#supported-games) · [Quick start](#quick-start)
 
 One HTML file runs offline in your browser. Your save stays on your computer, and the editor downloads a new D64 so you can keep the original campaign.
 
-![The Azure Bonds editor shows a six-member party with Rowan’s current HP restored to 64 and the edited value highlighted.](docs/party-editor.png)
+![Curse of the Azure Bonds with two active characters and four reserves marked by gold asterisks](docs/reserves.png)
+
+**Which copy am I editing?** A gold asterisk (\*) marks a reserve file. Unmarked names belong to the saved party. If you see the same name twice, each copy has its own stats and inventory. Editing one leaves the other alone.
 
 ## What would you change before the next battle?
 
@@ -19,11 +21,13 @@ One HTML file runs offline in your browser. Your save stays on your computer, an
 
 The editor recognises these **Commodore 64 EasyFlash** saves by the files inside your D64. You can name the disk image whatever you like.
 
-| Game | Required files on the save disk | Catalogue entries |
+| Game | Party files on the save disk | Catalogue entries |
 | --- | --- | ---: |
 | Pool of Radiance | `SAVEDGAME0` and `SAVEDGAME1` together | 287 |
 | Curse of the Azure Bonds | `SAVEAZURE` | 133 |
 | Secret of the Silver Blades | `SAVEDBASH` | 171 |
+
+You can also open a disk with just the separate reserve files for one game. Keep different games on separate disks.
 
 ## Quick start
 
@@ -32,7 +36,9 @@ The editor recognises these **Commodore 64 EasyFlash** saves by the files inside
 3. Drop your D64 onto the editor. Check the game title and filename at the top, then select a character.
 4. Make changes under **Character stats** or **Inventory**. Switch characters to edit several party members before saving.
 5. Review the change list and click the game’s **Save** button. Mount the downloaded D64 in the drive you selected at EasyFlash startup.
-6. Choose **Load Saved Game → DISK**.
+6. For active characters choose **Load Saved Game → DISK**. For a reserve, use **Add Character to Party** from disk with an open slot. Loading the party does not merge reserve edits.
+
+**Reserve HP in Curse and Silver Blades.** These games recalculate HP when a reserve joins and restore current HP to maximum. The editor shows a single target based on the existing HP bonus. Changing Constitution can change the result. To set current and maximum HP independently, save the character in the party first.
 
 > **Still seeing the old party?** Check that you mounted the newly downloaded D64 and selected **DISK**. The **EF1**, **EF2** and **EF3** slots load separate saves from the cartridge.
 
@@ -45,11 +51,11 @@ For a gear upgrade, select an empty slot under **Inventory**, search for a weapo
 <details>
 <summary><strong>Compatibility and testing</strong></summary>
 
-The editor works with party saves on D64 images. It skips individual character files and does not write to cartridges. It rejects mixed-game disks and incomplete Pool of Radiance saves. Values are decimal, and the game’s normal limits can be lower than the editor’s storage limits.
+The editor works with EasyFlash D64 saves. It does not write to cartridges. Use sensible in-game values, as the file format can store numbers outside the game’s normal range.
 
-In Microsoft Edge, 703 single-change exports matched the expected disk bytes. All 591 catalogue entries were inserted and read back. Edited saves for all three games were loaded in VICE 3.11 to check stats and equipment.
+In Edge, 916 single-change exports matched the expected bytes. Tests covered all 591 catalogue entries. In VICE 3.11, all three games loaded edited parties and added edited reserve characters. Physical hardware, other editions and every item effect remain unverified.
 
-The Silver Blades test used starter party data from the cartridge. Physical hardware, other game editions and every magical effect have not been verified.
+Open **docs/Handoff-Report.html** from the extracted ZIP for the test breakdown and in-game screenshots.
 
 </details>
 
@@ -58,3 +64,7 @@ The Silver Blades test used starter party data from the cartridge. Physical hard
 [Report a problem or suggest a feature](https://github.com/benkrall1973/c64-gold-box-party-editor/issues). For bugs, include the game, browser, emulator version, steps you took and what happened. Please leave out personal saves and cartridge files.
 
 This unofficial fan utility includes game-specific item data. No game programs, cartridge images or player saves are distributed here.
+
+## License
+
+The editor code is licensed under the [GNU General Public License, version 3 only](LICENSE) (SPDX ID `GPL-3.0-only`). The HTML contains the complete editor source. Third-party game names, game data and screenshots remain subject to their respective owners’ rights.

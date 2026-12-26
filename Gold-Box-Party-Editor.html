@@ -3,26 +3,26 @@
 <title>Gold Box party editor</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0b1422;color:#edf2fa;font:16px/1.5 system-ui,sans-serif;color-scheme:dark}main{max-width:990px;padding:42px 22px;margin:auto}header,.bar,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{border-bottom:1px solid #34455c;padding-bottom:24px}h1,h2{font:normal clamp(32px,5vw,48px) Georgia,serif;margin:7px 0}h2{font-size:32px}small,h3{font: bold 12px/1.5 monospace;letter-spacing:1.6px;text-transform:uppercase;color:#8adad7}h3{margin:20px 0 9px}button,input{font:inherit;border-radius:7px;border:1px solid #405470;padding:10px 14px;background:#101d30;color:inherit}button{cursor:pointer;font-weight:600}button:hover:not(:disabled),button[aria-pressed=true]{background:#203e53;border-color:#89d9da}button.primary{background:#91e1d6;color:#092331;border-color:transparent}button.primary:hover:not(:disabled){background:#b8f2ec}button:disabled{opacity:.45;cursor:default}p,footer,#disk{color:#afbed2}#drop{margin:30px 0;border:1px dashed #52718b;border-radius:14px;padding:55px 23px;text-align:center;background:#122137}#drop p{max-width:480px;margin:14px auto 24px}#disk{padding:17px 0;overflow-wrap:anywhere}.layout{display:grid;grid-template-columns:210px 1fr;gap:22px}article{background:#132137;border:1px solid #2c3d55;border-radius:12px;padding:12px 24px 25px}nav button{width:100%;margin-bottom:8px;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:6px;overflow-wrap:anywhere}nav span{font:13px monospace;color:#9ad5d9;white-space:nowrap}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}label{font-size:14px;color:#c2d0e3}input{font:18px monospace;width:100%;margin-top:4px;display:block}input.changed{color:#ffc875;border-color:#bf9253}input:invalid{border-color:#ff9187}footer{padding:19px 0;border-top:1px solid #34455c;margin-top:20px}summary{cursor:pointer;color:#ade5e2}#err{color:#ffab98}#notice{color:#9fe4ce}details{padding:12px 0}#changes{font-size:14px;color:#ffd495}button:focus-visible,input:focus{outline:2px solid #8adad7} @media(max-width:670px){.layout{display:block}.grid{grid-template-columns:1fr 1fr}article{padding:12px}nav button{width:auto;display:inline-flex;margin-right:6px}main{padding:20px 14px}}
-main{max-width:1150px}article,.layout>*{min-width:0}#bag{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}#bag button{text-align:left;font:13px/1.35 monospace;padding:9px;overflow-wrap:anywhere}#bag .empty{color:#a0b1c7}#bag .modified{color:#ffd495}select{max-width:100%;width:100%;padding:10px;background:#101d30;color:inherit;font:inherit;border-radius:7px;border:1px solid #405470}#pick{font:14px monospace;margin:10px 0;padding:4px}option{padding:5px}#inv p{font-size:14px;margin:9px 0}.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end}.tabs{display:flex;gap:8px;margin-top:10px}#slot,#hint{overflow-wrap:anywhere}#qty{display:inline;width:90px}#stack{margin:8px 0}#inv button{font-size:14px}#pick option:checked{background:#36616a;color:white}@media(max-width:550px){#bag,.tools{grid-template-columns:1fr}#pick{font-size:12px}}#disk{position:sticky;top:0;z-index:3;background:#112939;border-left:5px solid var(--accent);padding:12px 18px;margin:15px 0;box-shadow:0 5px 14px #081322ab}#gameName{color:var(--accent);font:normal 26px Georgia}#files{color:var(--accent)}#fileName{font:600 15px monospace;color:white;margin:6px 0;unicode-bidi:isolate}#member{overflow-wrap:anywhere}#err{color:#ffad91;margin-top:8px}#notice{overflow-wrap:anywhere}html{scroll-padding-top:142px}#export{white-space:normal}#inv .tools{min-width:0}@media(max-width:600px){#gameName{font-size:21px}#disk{padding:10px}#fileName{max-height:48px;overflow:auto}#files{font-size:10px}#export{max-width:100%}}</style>
+main{max-width:1150px}article,.layout>*{min-width:0}#bag{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}#bag button{text-align:left;font:13px/1.35 monospace;padding:9px;overflow-wrap:anywhere}#bag .empty{color:#a0b1c7}#bag .modified{color:#ffd495}select{max-width:100%;width:100%;padding:10px;background:#101d30;color:inherit;font:inherit;border-radius:7px;border:1px solid #405470}#pick{font:14px monospace;margin:10px 0;padding:4px}option{padding:5px}#inv p{font-size:14px;margin:9px 0}.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end}.tabs{display:flex;gap:8px;margin-top:10px}#slot,#hint{overflow-wrap:anywhere}#qty{display:inline;width:90px}#stack{margin:8px 0}#inv button{font-size:14px}#pick option:checked{background:#36616a;color:white}@media(max-width:550px){#bag,.tools{grid-template-columns:1fr}#pick{font-size:12px}}#disk{position:sticky;top:0;z-index:3;background:#112939;border-left:5px solid var(--accent);padding:12px 18px;margin:15px 0;box-shadow:0 5px 14px #081322ab}#gameName{color:var(--accent);font:normal 26px Georgia}#files{color:var(--accent)}#fileName{font:600 15px monospace;color:white;margin:6px 0;unicode-bidi:isolate}#member{overflow-wrap:anywhere}#err{color:#ffad91;margin-top:8px}#notice{overflow-wrap:anywhere}html{scroll-padding-top:142px}#export{white-space:normal}#inv .tools{min-width:0}@media(max-width:600px){#gameName{font-size:21px}#disk{padding:10px}#fileName{max-height:48px;overflow:auto}#files{font-size:10px}#export{max-width:100%}}.star{color:#ffd06b}nav button.reserve b{margin-right:auto}nav button.firstReserve{margin-top:16px;position:relative}nav button.firstReserve:before{content:"";position:absolute;left:0;right:0;top:-13px;border-top:1px solid #617282}#status{display:block;font:13px system-ui;margin-top:4px;color:#9ad5d9}#status.star{color:#ffd06b}</style>
 <main>
 <header><div><small>Commodore 64 &nbsp; / &nbsp; EasyFlash</small><h1>Gold Box party editor</h1></div><button id="open">Open another disk</button></header>
 <input id="file" type="file" accept=".d64" style="display:none">
 <div id="err" role="alert"></div>
-<div id="drop"><small>Pool of Radiance &nbsp; · &nbsp; Curse of the Azure Bonds &nbsp; · &nbsp; Secret of the Silver Blades</small><h2>Open a saved party</h2><p>Open or drop a C64 EasyFlash save disk (.d64). The editor detects the game from the files inside. Only named party members appear. Use a backup. Cartridge slots EF1–EF3 and individual character files are not edited.</p><button class="primary" id="choose">Choose save disk</button></div>
+<div id="drop"><small>Pool of Radiance &nbsp; · &nbsp; Curse of the Azure Bonds &nbsp; · &nbsp; Secret of the Silver Blades</small><h2>Open a save disk</h2><p>Open or drop a C64 EasyFlash save disk (.d64). The editor detects the game from the files inside. Edit party members and separate reserve files. Use a backup. Cartridge slots EF1–EF3 are unsupported.</p><button class="primary" id="choose">Choose save disk</button></div>
 <div id="editor" hidden>
 <section id="disk"><strong id="gameName"></strong><div id="fileName"></div><small id="files"></small></section>
-<div class="layout"><aside><h3>Active party</h3><nav id="roster"></nav><p>Switch members to edit several characters in one copy.</p></aside>
-<article><div class="bar"><h2 id="member"></h2><button id="restore">Reset member</button></div><div class="tabs"><button id="stats">Character stats</button><button id="gear">Inventory</button></div>
+<div class="layout"><aside><h3>Characters</h3><nav id="roster"></nav><p><b class="star">*</b> Reserve character. A matching party name is a separate copy.</p></aside>
+<article><div class="bar"><div><h2 id="member"></h2><small id="status"></small></div><button id="restore">Reset member</button></div><div class="tabs"><button id="stats">Character stats</button><button id="gear">Inventory</button></div>
 <div id="inv"><h3>Inventory · 16 slots</h3><p>An empty slot is selected when available. Choose a different slot to replace an item.</p><div id="bag"></div>
 <p id="slot"></p><div class="bar"><button id="remove">Clear slot</button><button id="revert">Reset slot</button></div>
 <div id="stack"><label>Stack size <input id="qty" type="number" min="1" max="255" required step="1"></label> <button id="setqty">Set quantity</button></div>
 <h3><span id="catalogTitle"></span></h3><div class="tools"><label>Source or category<select id="kind"></select></label><label>Find an item<input id="search" type="search" placeholder="Try sword or wand"></label></div>
 <select id="pick" size="6" aria-label="Items"></select><div class="bar"><button class="primary" id="apply">Add item</button><label><input type="checkbox" id="identify" checked style="width:auto;display:inline"> Add identified</label></div><p id="hint"></p>
-<details><summary>Item notes</summary><p>Choose Party copies to duplicate an item without removing the original. Numbers in brackets identify catalogue variants. Scroll numbers are spell IDs. Clear Add identified to preserve the original identification flags. Class warnings are advisory. Cursed items may be hard to remove in game. Check weight and encumbrance after loading.</p></details></div><div id="fields"></div></article></div>
+<details><summary>Item notes</summary><p>Choose Party copies to duplicate an active or reserve item without removing the original. Numbers in brackets identify catalogue variants. Scroll numbers are spell IDs. Clear Add identified to preserve the original identification flags. Class warnings are advisory. Cursed items may be hard to remove in game. Check weight and encumbrance after loading.</p></details></div><div id="fields"></div></article></div>
 <footer><div id="count" aria-live="polite"></div><div class="bar"><button id="undo">Undo all</button><button class="primary" id="export">Save edited D64</button></div></footer>
 <div id="changes"></div><p id="notice" role="status"></p>
 </div>
-<details open><summary>Using your edited disk</summary><p>Open the save D64, edit decimal values, then save a new copy. Mount the downloaded copy in the drive selected at startup. In the game choose <b>Load Saved Game → DISK</b>. EF1, EF2 and EF3 use separate saves. Keep your original disk as a backup.</p><p>Stats apply as you type. Use Set quantity for stacks. Review the change list before saving. Current HP is the amount remaining. Maximum HP is the healing limit. Pool of Radiance has a single ability panel. The other games have separate current and base abilities. Temporary game effects may change current scores. The editor checks storage limits only. Save with the party together to include everyone.</p></details>
+<details open><summary>Using your edited disk</summary><p>Open the save D64, edit decimal values, then save a new copy. Mount the downloaded copy in the drive selected at startup. In the game choose <b>Load Saved Game → DISK</b>. EF1, EF2 and EF3 use separate saves. Keep your original disk as a backup.</p><p>Stats apply as you type. Use Set quantity for stacks. Review the change list before saving. Current HP is the amount remaining. Maximum HP is the healing limit. Pool of Radiance has a single ability panel. The other games have separate current and base abilities. Temporary game effects may change current scores. The editor checks storage limits only. A matching active name and reserve name are independent. Back up your disk before adding a character in the game. For a reserve character, choose Add Character to Party from disk with a free slot. Loading the saved game does not replace an existing party member with a reserve copy.</p></details>
 <small>Offline &nbsp; / &nbsp; C64 EasyFlash · Party saves</small>
 </main>
 <script>
@@ -42,24 +42,33 @@ function party(a){
   for(let j=1;j<t;j++)s+=sectors(j)
   const p=s*256;check(p+256<=a.length&&!used.has(p));used.add(p);return p
  }
- let dir=block(18,0),map=null;const tables=new Map()
+ let dir=block(18,0),map=null;const tables=new Map(),separate=[]
  while(a[dir]){
   dir=block(a[dir],a[dir+1])
   for(let i=dir+2;i<dir+256;i+=32){
    if(!(a[i]&7))continue
    const key=String.fromCharCode(...a.slice(i+3,i+19)).replace(/[\xa0 ]+$/,'')
    const target=['SAVEAZURE','SAVEDBASH','SAVEDGAME0','SAVEDGAME1'].includes(key)
+   const solo=a[i]===130&&[1,2,5].includes(key.charCodeAt(0))&&/^[ -~]{1,15}$/.test(key.slice(1))
+   if(solo){map=[];separate.push({key,map})}
    if(target){check(!tables.has(key)&&a[i]===130,'Duplicate or incomplete save file. Open a clean copy.');map=[];tables.set(key,map)}
    let t=a[i+1],s=a[i+2]
    while(t){
     const p=block(t,s);t=a[p];s=a[p+1]
-    if(target){check(t||s>0);for(let j=2;j<(t?256:s+1);j++)map.push(p+j)}
+    if(target||solo){check(t||s>0);for(let j=2;j<(t?256:s+1);j++)map.push(p+j)}
    }
   }
  }
- const games=Object.values(profiles).filter(g=>g.keys.some(k=>tables.has(k)))
- check(games.length===1,games.length?'Multiple games detected. Open a single-game disk.':'No supported party save found. Save to DISK in the game first.')
+ const formats={SAVEDGAME0:[1,107],SAVEAZURE:[2,124],SAVEDBASH:[5,124]}
+ function matches(g,{key,map:m}){
+  const [prefix,page]=formats[g.keys[0]]
+  return key.charCodeAt(0)===prefix&&m.length===582&&a[m[0]]===0&&a[m[1]]===page
+ }
+ const games=Object.values(profiles).filter(g=>tables.size?g.keys.some(k=>tables.has(k)):separate.some(f=>matches(g,f)))
+ check(games.length===1,games.length?'Multiple games detected. Open a single-game disk.':'No recognised party or reserve file found. Save to DISK in the game first.')
  const profile=games[0]
+ let people=[];people.profile=profile;people.hasParty=!!tables.size
+ if(tables.size){
  for(let [i,key] of profile.keys.entries()){
   const m=tables.get(key)
   check(m,profile.title+' needs both SAVEDGAME0 and SAVEDGAME1 on the same disk.')
@@ -67,7 +76,6 @@ function party(a){
  }
  map=tables.get(profile.keys[0])
  if(profile.keys.length===2)map=map.concat(tables.get(profile.keys[1]).slice(2))
- let people=[];people.profile=profile
  for(let start=0x400;start<0xc00;start+=256){
   const extra=2+0x1c00+((start-0x400)/256)*32
   const bytes=map.slice(start+2,start+258).concat(map.slice(extra,extra+32))
@@ -75,19 +83,32 @@ function party(a){
   const name=String.fromCharCode(...bytes.slice(0,16).map(i=>a[i])).split('\0')[0].trim()
   if(/^[ -~]+$/.test(name))people.push({name,bytes,inv:map.slice(start+3074,start+3330)})
  }
- check(people.length,'No named party members. Save with your group together.')
+ }
+ people.active=people.length
+ for(const {key,map:m} of separate){
+  if(!matches(profile,{key,map:m}))continue
+  const name=String.fromCharCode(...m.slice(2,18).map(i=>a[i])).split('\0')[0].trim()
+  if(!name||name!==key.slice(1).trim()||separate.filter(x=>x.key===key).length!==1)continue
+  people.push({name:name+' *',reserve:true,bytes:m.slice(2,290),inv:m.slice(290,546)})
+ }
+ check(people.length,'No recognised characters found.')
  return people
 }
 const read=(a,r,o,w=1)=>{let n=0;while(w--)n=n*256+a[r.bytes[o+w]];return n}
 function write(a,r,o,w,n){for(let j=0;j<w;j++){a[r.bytes[o+j]]=n&255;n>>>=8}}
 let original,working,people,selected,filename
 let all=[],groups=[],catalog=[],words=[],game
+function rejoin(r){return r.reserve&&people.profile.keys[0]!=='SAVEDGAME0'}
 function diff(){
  let result=[]
  people.forEach(r=>groups.forEach(([group,...items])=>items.forEach(([k,o,w=1])=>{
   let before=read(original,r,o,w),after=read(working,r,o,w)
   if(before!==after)result.push({r,o,w,after,text:r.name+' · '+group+' / '+k+'   '+before+' → '+after})
  })))
+ for(const r of people)if(rejoin(r)){
+  const before=read(original,r,237),after=read(working,r,237)
+  if(before!==after)result.push({r,o:237,w:1,after,text:r.name+' · Base HP   '+before+' → '+after})
+ }
  for(const r of people)for(const j of slots)if(changedSlot(r,j))result.push({r,j,text:r.name+' · Slot '+(16-j)+' · '+labelItem(item(original,r,j))+' → '+labelItem(item(working,r,j))})
  return result
 }
@@ -108,7 +129,7 @@ function configure(g){
  el('kind').replaceChildren()
  for(const k of ['All items','Party copies',...new Set(catalog.map(group))])el('kind').add(new Option(k,k))
  el('gameName').textContent=g.title;el('fileName').textContent=filename
- el('files').textContent=g.keys.join(' + ')+' · '+people.length+' party members'
+ el('files').textContent=(people.hasParty?g.keys.join(' + '):'Reserve files only')+' · '+people.active+' active · '+(people.length-people.active)+' reserve'
  el('catalogTitle').textContent=g.title+' · '+catalog.length+' records'
  el('disk').style.setProperty('--accent',g.color)
  el('export').textContent='Save '+g.title+' D64'
@@ -230,14 +251,25 @@ function tab(bag){
 el('stats').onclick=()=>tab(false);el('gear').onclick=()=>tab(true);tab(false)
 
 function show(i){
- selected=i;let r=people[i];el('member').textContent=r.name;el('fields').replaceChildren()
+ selected=i;let r=people[i];el('member').textContent=r.name;el('status').textContent=r.reserve?'Reserve · separate file':'Active party · saved game';el('status').className=r.reserve?'star':'';el('fields').replaceChildren()
+ const linked=rejoin(r),bonus=linked?read(original,r,118)-read(original,r,237):0
+ if(linked)el('status').textContent+=' · Joining resets HP to maximum. Target assumes the same HP bonus. Constitution changes or game effects may alter it.'
  for(let [title,...items] of groups){
   let h=document.createElement('h3'),grid=document.createElement('div');grid.className='grid';h.textContent=title;el('fields').append(h,grid)
   for(let [key,o,w=1] of items){
    let label=document.createElement('label'),v=document.createElement('input')
    label.textContent=key;v.type='number';v.required=true;v.min=0;v.max=256**w-1;v.step=1;v.value=read(working,r,o,w);v.dataset.offset=o
+   if(linked&&o===281)continue
+   if(linked&&o===118){
+    v.min=Math.max(1,bonus+1,read(original,r,160));v.max=Math.min(219,255+bonus)
+    label.textContent='HP target ('+v.min+'–'+v.max+')'
+    if(+v.value<+v.min||+v.value>+v.max){v.disabled=true;label.textContent='Edit HP in party'}
+   }
    let mark=()=>v.classList.toggle('changed',v.valueAsNumber!==read(original,r,o,w))
-   v.oninput=()=>{if(v.validity.valid)write(working,r,o,w,v.valueAsNumber);mark();refresh()}
+   v.oninput=()=>{if(v.validity.valid){
+    let n=v.valueAsNumber;write(working,r,o,w,n)
+    if(linked&&o===118){write(working,r,237,1,n-bonus);write(working,r,281,1,n===read(original,r,118)?read(original,r,281):n)}
+   }mark();refresh()}
    mark();label.append(v);grid.append(label)
   }
  }
@@ -251,7 +283,13 @@ async function openDisk(file){
   el('err').textContent='';el('drop').hidden=true;el('editor').hidden=false;el('open').hidden=false
   configure(members.profile)
   el('roster').replaceChildren(...people.map((r,i)=>{
-   const b=document.createElement('button');b.append(r.name,document.createElement('span'))
+   const b=document.createElement('button');b.append(r.reserve?r.name.slice(0,-2):r.name)
+   if(r.reserve){
+    b.className='reserve'+(i===people.active&&i?' firstReserve':'')
+    const star=document.createElement('b');star.className='star';star.textContent=' *';b.append(star)
+    b.setAttribute('aria-label',r.name.slice(0,-2)+' reserve character')
+   }
+   b.append(document.createElement('span'))
    b.onclick=()=>{const bad=el('fields').querySelector(':invalid');if(bad)bad.reportValidity();else show(i)};return b
   }))
   tab(false);el("identify").checked=true;el("kind").selectedIndex=0;el("search").value="";show(0)
@@ -262,8 +300,8 @@ el('choose').onclick=el('open').onclick=()=>el('file').click()
 el('file').onchange=e=>{const f=e.target.files[0];e.target.value='';return openDisk(f)}
 document.ondragover=e=>e.preventDefault()
 document.ondrop=e=>{e.preventDefault();return openDisk(e.dataTransfer.files[0])}
-el('restore').onclick=()=>{let r=people[selected];for(let j of slots)putItem(working,r,j,item(original,r,j));for(let [,o,w=1] of all)write(working,r,o,w,read(original,r,o,w));show(selected)}
-el('undo').onclick=()=>{if(confirm('Restore the entire party to the opened disk?')){working=original.slice();show(selected)}}
+el('restore').onclick=()=>{let r=people[selected];if(rejoin(r))write(working,r,237,1,read(original,r,237));for(let j of slots)putItem(working,r,j,item(original,r,j));for(let [,o,w=1] of all)write(working,r,o,w,read(original,r,o,w));show(selected)}
+el('undo').onclick=()=>{if(confirm('Restore all characters to the opened disk?')){working=original.slice();show(selected)}}
 function output(){
  const a=original.slice()
  for(let {r,o,w,after,j} of diff())if(j!==undefined)putItem(a,r,j,item(working,r,j));else write(a,r,o,w,after)

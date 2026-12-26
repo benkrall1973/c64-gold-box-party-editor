@@ -1,0 +1,23 @@
+C64 GOLD BOX PARTY & RESERVE EDITOR
+
+Pool of Radiance | Curse of the Azure Bonds | Secret of the Silver Blades
+
+1. Back up your save disk. In the EasyFlash game, save to DISK.
+2. Extract this ZIP and open Gold-Box-Party-Editor.html in Edge.
+3. Choose your D64. Check the game title, filename and character status.
+4. Names without a star belong to the saved party. A gold * means a separate
+   reserve file. If a name appears twice, the two copies are independent.
+5. Edit stats or choose an inventory slot and an item. Apply the item or use
+   Set quantity for ammunition. Unready equipped items in the game first.
+6. Review pending changes and save the edited D64. Mount the downloaded copy.
+7. For active edits use Load Saved Game and select DISK. For reserve edits use
+   Add Character to Party from disk with an available slot. Loading a party
+   does not merge its members with separate files of the same name.
+
+Keep your backup. Adding a reserve in the game can change the disk.
+Curse and Silver recalculate reserve HP upon joining and restore it to maximum.
+Their HP target assumes the same bonus. If you change Constitution, check HP
+after joining. To set current and maximum separately, edit the saved party.
+Use sensible in-game values. Storage limits can exceed game rules.
+Internal cartridge saves EF1, EF2 and EF3 are unsupported.
+The editor runs locally. No game, cartridge or saved adventure is included.
