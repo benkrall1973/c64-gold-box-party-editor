@@ -1,0 +1,6 @@
+# Local save disks, cartridge images and emulator snapshots
+*.[dD]64
+*.[cC][rR][tT]
+*.[vV][sS][fF]
+*.prg
+*.zip
