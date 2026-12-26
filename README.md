@@ -21,13 +21,13 @@ One HTML file runs offline in your browser. Your save stays on your computer, an
 
 The editor recognises these **Commodore 64 EasyFlash** saves by the files inside your D64. You can name the disk image whatever you like.
 
-| Game | Party files on the save disk | Catalogue entries |
-| --- | --- | ---: |
-| Pool of Radiance | `SAVEDGAME0` and `SAVEDGAME1` together | 287 |
-| Curse of the Azure Bonds | `SAVEAZURE` | 133 |
-| Secret of the Silver Blades | `SAVEDBASH` | 171 |
+| Game | Party save files | Individual character saves | Catalogue entries |
+| --- | --- | --- | ---: |
+| Pool of Radiance | `SAVEDGAME0` and `SAVEDGAME1` together | Supported · e.g. `CARL` | 287 |
+| Curse of the Azure Bonds | `SAVEAZURE` | Supported · e.g. `SETH` | 133 |
+| Secret of the Silver Blades | `SAVEDBASH` | Supported · e.g. `GUY DE VALOIS` | 171 |
 
-You can also open a disk with just the separate reserve files for one game. Keep different games on separate disks.
+**Open the D64 containing your individual saves.** The names above are examples. Each separately saved character appears in the roster with a gold asterisk (\*). The disk can contain a party, individual characters or both. You don’t need to add characters back to the party to edit them. Keep different games on separate disks.
 
 ## Quick start
 
