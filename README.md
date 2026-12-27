@@ -10,6 +10,8 @@ Extract the ZIP and open **Gold-Box-Party-Editor.html** in your browser. No inst
 
 > **Use an EasyFlash DISK save (.D64).** Back up your original before editing. The editor saves a new disk image. Cartridge slots EF1–EF3 are separate and unsupported.
 
+[![Morgaine’s spellbook in Secret of the Silver Blades, with learned spells, ready copies and the party and reserve roster](docs/Gold-Box-v1-Reddit.png)](docs/Gold-Box-v1-Reddit.png)
+
 ## What’s new in v1.0.0
 
 - **Choose what your spellcasters know and have ready.** Manage learned spells and ready copies by spell level. See how many slots you have left before heading back into battle.
