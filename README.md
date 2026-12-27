@@ -1,4 +1,4 @@
-# C64 EasyFlash Gold Box Party & Reserve Editor
+# C64 EasyFlash Gold Box Party & Reserve Editor · v1.0.0
 
 **Give your party a second shot at that dungeon.** Heal a battered fighter, restock your archer’s quiver, or see what a Long Sword +5 can do in *Curse of the Azure Bonds*. Edit characters while they’re still in your party, or open separately saved characters on the same D64.
 
@@ -10,8 +10,13 @@ One HTML file runs offline in your browser. Your save stays on your computer, an
 
 **Which copy am I editing?** A gold asterisk (\*) marks a reserve file. Unmarked names belong to the saved party. If you see the same name twice, each copy has its own stats and inventory. Editing one leaves the other alone.
 
+> **Back up your D64 before editing.** Keep the original until you have loaded and checked the edited copy in the game.
+
 ## What would you change before the next battle?
 
+- **Prepare your spellcasters.** Review learned spells and manage ready copies by spell level in the Spells tab.
+- **See who’s in the party.** Check class, level, status and HP in the roster. Select a character to see race and gender or change alignment. Paladin and ranger warnings are advisory. Edited characters are marked.
+- **Find the right gear.** Filter by item type, sort by name or type, read scroll spell names and check remaining wand charges. Sorting leaves disk slots in place.
 - **Recover from a tough fight.** Restore current HP or raise maximum HP. Adjust ability scores, experience, age and wealth for each character without removing anyone from the party.
 - **Try a different loadout.** Search the game’s catalogue for enchanted weapons, armour, wands, potions and scrolls. Copy a favourite item to another party member while the original stays with its owner.
 - **Manage all 16 inventory slots.** Set ammunition quantities, add magic items already identified and see warnings for cursed gear. The game still decides what each character can equip.
@@ -34,7 +39,7 @@ The editor recognises these **Commodore 64 EasyFlash** saves by the files inside
 1. Save your party to **DISK** in the game. Keep a backup of the D64.
 2. [Download the ZIP](https://github.com/benkrall1973/c64-gold-box-party-editor/archive/refs/heads/main.zip), extract it and open **Gold-Box-Party-Editor.html** in your browser.
 3. Drop your D64 onto the editor. Check the game title and filename at the top, then select a character.
-4. Make changes under **Character stats** or **Inventory**. Switch characters to edit several party members before saving.
+4. Make changes under **Character stats**, **Inventory** or **Spells**, or choose an alignment above the tabs. Switch characters to edit several party members before saving.
 5. Review the change list and click the game’s **Save** button. Mount the downloaded D64 in the drive you selected at EasyFlash startup.
 6. For active characters choose **Load Saved Game → DISK**. For a reserve, use **Add Character to Party** from disk with an open slot. Loading the party does not merge reserve edits.
 
@@ -53,9 +58,11 @@ For a gear upgrade, select an empty slot under **Inventory**, search for a weapo
 
 The editor works with EasyFlash D64 saves. It does not write to cartridges. Use sensible in-game values, as the file format can store numbers outside the game’s normal range.
 
-In Edge, 916 single-change exports matched the expected bytes. Tests covered all 591 catalogue entries. In VICE 3.11, all three games loaded edited parties and added edited reserve characters. Physical hardware, other editions and every item effect remain unverified.
+For v1.0.0, Edge tests covered 948 spell checks and 216 alignment cases. Combined party and reserve edits matched the expected D64 bytes in all three games. VICE displayed the edited alignment in each game. Physical hardware and every possible gameplay combination remain unverified.
 
-Open **docs/Handoff-Report.html** from the extracted ZIP for the test breakdown and in-game screenshots.
+Earlier testing in Edge found that 916 single-change exports matched the expected bytes. Tests covered all 591 catalogue entries. In VICE 3.11, all three games loaded edited parties and added edited reserve characters. Physical hardware, other editions and every item effect remain unverified.
+
+Open **docs/Handoff-Report.html** from the extracted ZIP for the earlier test breakdown and in-game screenshots.
 
 </details>
 
