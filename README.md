@@ -1,26 +1,41 @@
 # C64 EasyFlash Gold Box Party & Reserve Editor · v1.0.0
 
-**Give your party a second shot at that dungeon.** Heal a battered fighter, restock your archer’s quiver, or see what a Long Sword +5 can do in *Curse of the Azure Bonds*. Edit characters while they’re still in your party, or open separately saved characters on the same D64.
+**Edit your heroes without taking them out of the party.** Give your magic-user a new spell, put a Long Sword +5 in your fighter’s pack, or get a reserve character ready to rejoin the adventure.
 
-[**Download the editor (ZIP)**](https://github.com/benkrall1973/c64-gold-box-party-editor/archive/refs/heads/main.zip) · [Supported games](#supported-games) · [Quick start](#quick-start)
+One offline editor works with **Pool of Radiance**, **Curse of the Azure Bonds** and **Secret of the Silver Blades** on Commodore 64 EasyFlash.
 
-One HTML file runs offline in your browser. Your save stays on your computer, and the editor downloads a new D64 so you can keep the original campaign.
+[**Download the editor (ZIP)**](https://github.com/benkrall1973/c64-gold-box-party-editor/archive/refs/heads/main.zip) · [Quick start](#quick-start) · [Supported saves](#supported-games)
+
+Extract the ZIP and open **Gold-Box-Party-Editor.html** in your browser. No installation or account required. Your save stays on your computer.
+
+> **Use an EasyFlash DISK save (.D64).** Back up your original before editing. The editor saves a new disk image. Cartridge slots EF1–EF3 are separate and unsupported.
+
+## What’s new in v1.0.0
+
+- **Choose what your spellcasters know and have ready.** Manage learned spells and ready copies by spell level. See how many slots you have left before heading back into battle.
+- **Spot trouble at a glance.** The roster shows each hero’s class, level, status and HP. Multiclass characters show each level, and an **Edited** label helps you keep track of changes.
+- **Change alignment.** Select a hero to see race and gender and choose from all nine alignments. The editor warns you when a choice conflicts with paladin or ranger requirements.
+- **Know what’s in your pack.** Read the spells on a scroll and check how many charges a wand has left. Filter by item type or sort by name or type without moving anything between save slots.
+
+## Party members and individual characters
+
+Open a D64 containing a saved party, individual characters or both. You can edit a reserve even if all six party slots are full.
 
 ![Curse of the Azure Bonds with two active characters and four reserves marked by gold asterisks](docs/reserves.png)
 
-**Which copy am I editing?** A gold asterisk (\*) marks a reserve file. Unmarked names belong to the saved party. If you see the same name twice, each copy has its own stats and inventory. Editing one leaves the other alone.
+| Roster name | Which character changes? | How to use the edit in game |
+| --- | --- | --- |
+| `CARL` | Carl in the saved party | **Load Saved Game → DISK** |
+| `CARL *` | Carl’s separate reserve file, marked with a gold asterisk | **Add Character to Party** from disk with a free slot |
 
-> **Back up your D64 before editing.** Keep the original until you have loaded and checked the edited copy in the game.
+If both names appear, the copies are independent. Editing one leaves the other alone.
 
-## What would you change before the next battle?
+## Get ready for the next dungeon
 
-- **Prepare your spellcasters.** Review learned spells and manage ready copies by spell level in the Spells tab.
-- **See who’s in the party.** Check class, level, status and HP in the roster. Select a character to see race and gender or change alignment. Paladin and ranger warnings are advisory. Edited characters are marked.
-- **Find the right gear.** Filter by item type, sort by name or type, read scroll spell names and check remaining wand charges. Sorting leaves disk slots in place.
-- **Recover from a tough fight.** Restore current HP or raise maximum HP. Adjust ability scores, experience, age and wealth for each character without removing anyone from the party.
-- **Try a different loadout.** Search the game’s catalogue for enchanted weapons, armour, wands, potions and scrolls. Copy a favourite item to another party member while the original stays with its owner.
-- **Manage all 16 inventory slots.** Set ammunition quantities, add magic items already identified and see warnings for cursed gear. The game still decides what each character can equip.
-- **Experiment on a separate save.** Review exactly what changed, reset one slot or character, or undo everything. The game title and disk filename stay visible while you edit.
+- **Recover from a tough fight.** Adjust current and maximum HP, ability scores, experience, age and wealth.
+- **Outfit your party.** Search **591 catalogue entries across three games** for weapons, armour, potions and more. Copy a favourite item to another hero without taking it from its owner.
+- **Manage all 16 inventory slots.** Set ammunition quantities, add magic items already identified and watch for cursed gear warnings. The game decides what each hero can equip.
+- **Check your changes before saving.** Review edits across the party, reset a slot or character, or undo everything. The game title and disk filename stay visible while you work.
 
 ## Supported games
 
@@ -32,7 +47,7 @@ The editor recognises these **Commodore 64 EasyFlash** saves by the files inside
 | Curse of the Azure Bonds | `SAVEAZURE` | Supported · e.g. `SETH` | 133 |
 | Secret of the Silver Blades | `SAVEDBASH` | Supported · e.g. `GUY DE VALOIS` | 171 |
 
-**Open the D64 containing your individual saves.** The names above are examples. Each separately saved character appears in the roster with a gold asterisk (\*). The disk can contain a party, individual characters or both. You don’t need to add characters back to the party to edit them. Keep different games on separate disks.
+Individual filenames are examples. Keep saves from different games on separate disks.
 
 ## Quick start
 
