@@ -23,8 +23,6 @@ Extract the ZIP and open **Gold-Box-Party-Editor.html** in your browser. No inst
 
 Open a D64 containing a saved party, individual characters or both. You can edit a reserve even if all six party slots are full.
 
-![Curse of the Azure Bonds with two active characters and four reserves marked by gold asterisks](docs/reserves.png)
-
 | Roster name | Which character changes? | How to use the edit in game |
 | --- | --- | --- |
 | `CARL` | Carl in the saved party | **Load Saved Game → DISK** |
